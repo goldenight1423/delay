@@ -1,0 +1,15 @@
+{
+  "name": "n8n-delay-app",
+  "version": "1.0.0",
+  "description": "HTTP endpoint that waits N seconds and returns OK",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
